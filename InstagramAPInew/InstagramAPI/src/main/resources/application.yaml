@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: InstagramAPI
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: 1234
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+security:
+  secret:
+    key: myDefaultSecretKeyForInstagramAPIApplicationMinimum256bits!
+
+server:
+  port: 8080
